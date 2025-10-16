@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase | Online Store</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background-color: #1e1e2f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .hero {
+      background: linear-gradient(to right, #4e54c8, #8f94fb);
+      color: white;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 25px;
+      border: none;
+      background-color: #4e54c8;
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #2f3285;
+    }
+
+    .product-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 10px;
+      width: 250px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .subscribe {
+      background-color: #f0f0ff;
+      padding: 80px 20px;
+    }
+
+    input[type="email"] {
+      padding: 10px;
+      width: 250px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    footer {
+      background-color: #1e1e2f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>🛍️ ShopEase - Your Online Store</header>
+
+  <section class="hero">
+    <h1>Welcome to ShopEase</h1>
+    <p>Find the best deals and shop with ease!</p>
+    <button class="btn">Shop Now</button>
+  </section>
+
+  <section id="products">
+    <h2>Our Products</h2>
+    <div class="product-section">
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x180" alt="Product 1">
+        <h3>Stylish Shoes</h3>
+        <p>₹1,499</p>
+        <button class="btn">Add to Cart</button>
+        <button class="btn">Purchase</button>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x180" alt="Product 2">
+        <h3>Smart Watch</h3>
+        <p>₹2,999</p>
+        <button class="btn">Add to Cart</button>
+        <button class="btn">Purchase</button>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x180" alt="Product 3">
+        <h3>Wireless Headphones</h3>
+        <p>₹1,999</p>
+        <button class="btn">Add to Cart</button>
+        <button class="btn">Purchase</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="subscribe">
+    <h2>Subscribe to Our Newsletter</h2>
+    <p>Stay updated with the latest offers!</p>
+    <input type="email" placeholder="Enter your email" />
+    <button class="btn">Subscribe</button>
+  </section>
+
+  <footer>
+    © 2025 ShopEase. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
